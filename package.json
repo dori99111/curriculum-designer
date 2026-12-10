@@ -1,0 +1,9 @@
+{
+  "name": "currilink",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI curriculum project designer",
+  "engines": {
+    "node": "22.x"
+  }
+}
